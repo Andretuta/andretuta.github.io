@@ -15,6 +15,12 @@
   font-weight: 200 800;
   font-display: swap;
 }
+@font-face {
+  font-family: Anton;
+  src: url("./anton-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
 :root {
   --stage: #111214;
   --recess: #0b0c0d;
@@ -175,6 +181,42 @@ video::cue { font-family: var(--copy); font-size: clamp(.8125rem, 2.6cqi, 2.5rem
 [data-start][aria-current=true] .scene-title { color: var(--accent) }
 [data-start][aria-current=true] time { background: var(--accent); color: var(--accent-ink) }
 
+.race { border-top: 1px solid var(--hairline); background: var(--recess) }
+.race .wrap {
+  display: grid; grid-template-columns: minmax(0, 1.77fr) minmax(0, 1fr); align-items: center;
+  gap: clamp(36px, 5.8vw, 96px); padding-block: var(--air);
+}
+.race-copy { grid-column: 2; grid-row: 1; min-width: 0; container-type: inline-size }
+.case-kind, .explanation .case-kind { font-size: .9375rem; font-weight: 700; line-height: 1.4; margin: 0 0 20px; color: inherit }
+.race h2 { display: flex; margin: 0; line-height: 1 }
+/* Keep the colours and the three oblique strokes of the trailer's closing title. */
+.race-mark {
+  --foil-ivory: #fff8e4; --foil-signal: #eeff48; --foil-red: #ff4b21;
+  display: inline-flex; align-items: center; color: var(--foil-ivory); font: 400 min(18.6cqi, 5.625rem)/1 Anton, sans-serif;
+  letter-spacing: -.025em; transform: skewX(-11deg); margin-left: .08em;
+}
+.race-mark svg { width: .82em; height: .86em; fill: currentColor; stroke: none; margin-right: .065em }
+.race-mark svg path + path { fill: var(--foil-red) }
+.race-mark span { color: var(--foil-signal) }
+.race-text { font-size: clamp(1rem, 1.3vw, 1.125rem); line-height: 1.6; color: var(--secondary); margin-block: 24px; max-width: 44ch }
+.race-player { grid-column: 1; grid-row: 1; min-width: 0 }
+.race-player .screen { background-color: var(--stage); box-shadow: 0 18px 36px -12px var(--shade) }
+.race-player video:focus-visible { outline-offset: -3px }
+.roll { position: absolute; inset: 0; display: flex; justify-content: flex-start; align-items: flex-end; padding: 4% }
+.roll:focus-visible { outline-offset: -4px; border-radius: 14px }
+.roll span { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 18px; border-radius: 12px; color: var(--paper); background: var(--subtitle); box-shadow: inset 0 0 0 1px var(--glint); font-size: .9375rem; font-weight: 700; transition: color var(--ease), background-color var(--ease) }
+.roll time, .race-cuts time { font: 500 .875rem/1.2 var(--digits); font-variant-numeric: tabular-nums }
+.roll time { padding-left: 12px; border-left: 1px solid var(--waveform) }
+.roll:is(:hover,:focus-visible) span { color: var(--print); background-color: var(--paper) }
+.race-cuts { border-block-start: 1px solid var(--hairline) }
+.race-cuts button {
+  width: 100%; min-height: 46px; display: grid; grid-template-columns: 5rem 1fr auto;
+  align-items: center; text-align: left; font-size: .9375rem; font-weight: 600; border-bottom: 1px solid var(--hairline);
+}
+.race-cuts time { color: var(--dim) }
+.race-cuts button::after { content: ""; width: .65rem; height: .75rem; background: currentColor; clip-path: polygon(0 0,100% 50%,0 100%); margin: 0 6px 0 8px }
+.race-cuts button:is(:hover,[aria-current=true]), .race-cuts [aria-current=true] time { color: var(--accent) }
+.race-cuts [aria-current=true]::after { clip-path: polygon(0 100%,0 35%,22% 35%,22% 100%,39% 100%,39% 0,61% 0,61% 100%,78% 100%,78% 50%,100% 50%,100% 100%) }
 .formats { color: var(--print); background-color: var(--stock) }
 .formats .wrap, .info {
   display: grid;
@@ -187,7 +229,8 @@ video::cue { font-family: var(--copy); font-size: clamp(.8125rem, 2.6cqi, 2.5rem
 .prints img { display: block; width: 100%; height: auto; border-radius: 5px; box-shadow: 0 12px 24px -8px var(--print-shadow) }
 .prints figcaption { display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; align-items: baseline; font-size: .9375rem; font-weight: 700 }
 .prints figcaption span { font: 500 .875rem/1.5 var(--digits); color: var(--ink) }
-.explanation { max-width: 29rem }
+.explanation { max-width: 29rem; grid-column: 1; grid-row: 1 }
+.prints { grid-column: 2; grid-row: 1 }
 .formats h2 { font-size: clamp(3rem, 5.3vw, 5rem); max-width: 12ch; line-height: .99 }
 .explanation p, .instructions, .info ol { font-size: clamp(1rem, 1.32vw, 1.1875rem); line-height: 1.65; letter-spacing: -.01em; font-weight: 500 }
 .explanation p { margin: 24px 0; color: var(--ink); max-width: 40ch }
@@ -215,14 +258,11 @@ video::cue { font-family: var(--copy); font-size: clamp(.8125rem, 2.6cqi, 2.5rem
 .instructions summary:hover { color: var(--accent) }
 .instructions strong { display: inline-block; font-weight: 500 }
 .instructions p svg { height: 1em; width: 1em; vertical-align: -.16em; color: var(--dim) }
-.resources { display: flex; justify-content: space-between; gap: 0 24px; flex-wrap: wrap; margin-top: 20px }
-.resources a { color: var(--paper); font-size: 1rem; font-weight: 700; display: inline-flex; min-height: 44px; align-items: center; gap: 8px; text-decoration: underline; text-decoration-color: var(--waveform); text-underline-offset: .25em }
-.resources a:hover { color: var(--accent); text-decoration-color: currentColor }
-.resources svg { width: 15px; height: 15px }
 .availability { margin-top: 16px; font-size: .9375rem; color: var(--dim) }
 footer { border-top: 1px solid var(--hairline) }
 footer .wrap { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding-block: 28px; flex-wrap: wrap }
 footer .brand { font-size: 1.125rem }
+.sound-credit { font-size: .8125rem; line-height: 1.6; color: var(--dim); text-wrap: pretty }
 footer .links { gap: 4px 32px; flex-wrap: wrap }
 @media (min-width: 68rem) and (max-height: 840px) {
   .hero { padding-block: 36px }
@@ -269,6 +309,14 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   .lead p { margin: 0; max-width: 40ch }
   .chapters { margin-top: 20px }
   .duration { display: inline }
+  .race .wrap { grid-template-columns: minmax(0,1fr); gap: 24px; padding-block: 52px }
+  .race-copy { display: contents }
+  .race h2 { grid-row: 2 }
+  .race-mark { font-size: clamp(3rem, 15vw, 4.5rem) }
+  .race .case-kind { grid-row: 1; margin: 0 0 -8px }
+  .race-text { grid-row: 3; margin: 0; max-width: 62ch }
+  .race-player { grid-row: 4 }
+  .race-cuts { grid-row: 5 }
   .formats .wrap { gap: 32px; padding-block: 56px }
   .prints { gap: 12px }
   .formats h2 { font-size: 2.75rem }
@@ -280,6 +328,7 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   .availability { margin-top: 8px }
   .info ol, .instructions { max-width: 58ch }
   footer .wrap { padding-block: 20px }
+  .sound-credit { order: 3; flex-basis: 100% }
   footer .links { gap: 0 20px; font-size: .875rem }
 }
 @media (max-width: 39rem) {
@@ -308,14 +357,18 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   .chapters li { flex-basis: clamp(125px, 35vw, 176px) }
   .scene-title { font-size: .8125rem }
   .formats .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 44px }
-  .prints { max-width: 26rem }
+  .prints { max-width: 26rem; grid-column: 1; grid-row: 2 }
   .explanation { max-width: none }
   .formats h2 { max-width: 18ch; font-size: clamp(2.25rem, 9.5vw, 3rem) }
   .info h2 { font-size: 2.25rem }
   .info li { padding-left: 20px }
   .info li + li { margin-top: 16px }
   .info { padding-block: 40px }
-  .resources { margin-top: 12px }
+  .race .wrap { gap: 20px; padding-block: 44px }
+  .case-kind, .explanation .case-kind { font-size: .875rem; margin-bottom: 12px }
+  .roll span { font-size: .875rem; min-height: 44px; padding: 10px 14px; gap: 10px }
+  .race-cuts button { grid-template-columns: 4.5rem 1fr auto; font-size: .875rem }
+  .sound-credit { padding-block: 6px }
   footer .wrap { gap: 4px }
   footer .links { width: 100%; gap: 0 16px; font-size: .8125rem }
   footer .links a { gap: 4px }

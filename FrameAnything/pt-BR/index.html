@@ -20,8 +20,8 @@
   <link rel="canonical" href="https://andretuta.github.io/FrameAnything/pt-BR/">
   <link rel="icon" type="image/svg+xml" href="../mark.svg">
   <link rel="alternate" hreflang="en" href="../index.html">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/player.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=d4b8955e2c69">
+  <script src="../assets/player.js?v=9fba4fa1dc5b" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#monitor">Ir para o filme</a>
@@ -33,7 +33,7 @@
       </button>
       <nav id="sections" aria-label="Navegação principal">
         <a href="#demo">Filme</a>
-        <a href="#formats">Formatos</a>
+        <a href="#use-cases">Exemplos</a>
         <a href="#notes">Novidades <span class="nav-version">v1.1.0</span></a>
         <a href="#update">Como atualizar</a>
       </nav>
@@ -60,20 +60,20 @@
             <svg aria-hidden="true" viewBox="0 0 24 24" class="pause"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
             <span>Assistir com som</span>
           </button>
-          <noscript><a class="watch" href="../assets/FrameAnything.mp4">Abrir o MP4</a></noscript>
+          <noscript><a class="watch" href="../assets/FrameAnything.mp4?v=3284819aece1">Abrir o MP4</a></noscript>
         </div>
         <div class="monitor" id="monitor" tabindex="-1" role="group" aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything">
           <div class="screen">
             <video id="film" width="1920" height="1080" controls muted playsinline preload="none"
-              aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything" poster="../assets/poster.jpg" src="../assets/FrameAnything.mp4">
+              aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything" poster="../assets/poster.jpg" src="../assets/FrameAnything.mp4?v=3284819aece1">
               <track kind="captions" srclang="pt-BR" label="Legendas em português">
-              <a href="../assets/FrameAnything.mp4">Abrir o MP4</a>
+              <a href="../assets/FrameAnything.mp4?v=3284819aece1">Abrir o MP4</a>
             </video>
             <noscript><a href="../assets/FrameAnything.pt-BR.vtt">Legendas em português</a></noscript>
             <template id="subtitles">WEBVTT
 
 00:00:00.000 --&gt; 00:00:02.200
-[Agulha no disco. Tema de quatro notas.]
+[A agulha toca o disco. Entra o baixo.]
 FrameAnything. Edite vídeos pelo chat.
 
 00:00:02.520 --&gt; 00:00:04.380
@@ -90,7 +90,7 @@ Que visual combina com a Orbit Vinyl Night?
 [Clique] Cartaz marcante. Enviar resposta.
 
 00:00:12.080 --&gt; 00:00:14.230
-[Capas se abrem em leque.]
+[Disco arranha. Capas de papel deslizam.]
 39 estilos de vídeo.
 
 00:00:14.260 --&gt; 00:00:17.850
@@ -129,7 +129,7 @@ Salvar e exportar em MP4.
 ao formato Retrato 9:16.
 
 00:00:42.720 --&gt; 00:00:44.140
-[A exportação começa. Tempo acelerado.]
+[Clique duplo. Exportação acelerada.]
 
 00:00:44.320 --&gt; 00:00:47.220
 [Os dois vídeos passam lado a lado.]
@@ -140,13 +140,14 @@ Uma edição. Dois formatos.
 Salvos neste computador.
 
 00:00:50.050 --&gt; 00:00:51.980
+[O último acorde ressoa.]
 FrameAnything. Do chat ao corte final.</template>
             <span class="loading" role="status" hidden>Carregando vídeo…</span>
             <div class="failure" hidden>
               <p role="alert">Não foi possível reproduzir o filme aqui.</p>
               <div>
                 <button id="retry" type="button">Tentar de novo</button>
-                <a href="../assets/FrameAnything.mp4">Abrir o MP4</a>
+                <a href="../assets/FrameAnything.mp4?v=3284819aece1">Abrir o MP4</a>
               </div>
             </div>
           </div>
@@ -158,7 +159,7 @@ FrameAnything. Do chat ao corte final.</template>
             <div class="clock"><span id="elapsed">0:00</span><span class="duration"> / 0:52</span></div>
             <div class="soundtrack">
               <svg class="wave" aria-hidden="true" viewBox="0 0 704 32" preserveAspectRatio="none">
-                <path id="peaks" d="M2,5v22M6,12v8M10,5v22M14,5v22M18,12v8M22,14v4M26,6v20M30,8v16M34,11v10M38,9v14M42,7v18M46,8v16M50,11v10M54,7v18M58,9v14M62,12v8M66,6v20M70,9v14M74,10v12M78,6v20M82,5v22M86,10v12M90,11v10M94,6v20M98,12v8M102,9v14M106,10v12M110,3v26M114,8v16M118,6v20M122,2v28M126,9v14M130,10v12M134,2v28M138,7v18M142,11v10M146,10v12M150,7v18M154,11v10M158,9v14M162,6v20M166,5v22M170,9v14M174,3v26M178,5v22M182,7v18M186,4v24M190,2v28M194,2v28M198,11v10M202,1v30M206,5v22M210,5v22M214,5v22M218,3v26M222,6v20M226,4v24M230,1v30M234,9v14M238,8v16M242,2v28M246,6v20M250,11v10M254,10v12M258,7v18M262,8v16M266,11v10M270,7v18M274,8v16M278,11v10M282,7v18M286,7v18M290,10v12M294,7v18M298,4v24M302,10v12M306,13v6M310,6v20M314,11v10M318,10v12M322,11v10M326,3v26M330,7v18M334,6v20M338,1v30M342,9v14M346,8v16M350,3v26M354,2v28M358,8v16M362,7v18M366,3v26M370,5v22M374,9v14M378,5v22M382,6v20M386,8v16M390,4v24M394,4v24M398,7v18M402,6v20M406,2v28M410,6v20M414,10v12M418,3v26M422,7v18M426,6v20M430,13v6M434,11v10M438,13v6M442,11v10M446,2v28M450,9v14M454,7v18M458,8v16M462,4v24M466,11v10M470,11v10M474,7v18M478,9v14M482,11v10M486,5v22M490,6v20M494,9v14M498,5v22M502,4v24M506,7v18M510,5v22M514,3v26M518,7v18M522,10v12M526,7v18M530,8v16M534,7v18M538,9v14M542,6v20M546,10v12M550,11v10M554,4v24M558,11v10M562,10v12M566,7v18M570,4v24M574,11v10M578,11v10M582,6v20M586,11v10M590,7v18M594,7v18M598,4v24M602,9v14M606,4v24M610,3v26M614,7v18M618,7v18M622,2v28M626,7v18M630,9v14M634,6v20M638,4v24M642,4v24M646,9v14M650,6v20M654,6v20M658,10v12M662,1v30M666,9v14M670,7v18M674,9v14M678,2v28M682,2v28M686,4v24M690,7v18M694,13v6M698,15v2M702,15v2"/><use href="#peaks"/>
+                <path id="peaks" d="M2,14v4M6,13v6M10,11v10M14,8v16M18,12v8M22,8v16M26,9v14M30,10v12M34,11v10M38,12v8M42,11v10M46,13v6M50,13v6M54,10v12M58,12v8M62,11v10M66,11v10M70,11v10M74,11v10M78,12v8M82,10v12M86,13v6M90,11v10M94,11v10M98,12v8M102,11v10M106,11v10M110,4v24M114,7v18M118,7v18M122,4v24M126,11v10M130,6v20M134,6v20M138,8v16M142,7v18M146,10v12M150,6v20M154,8v16M158,8v16M162,3v26M166,6v20M170,5v22M174,7v18M178,3v26M182,6v20M186,7v18M190,2v28M194,10v12M198,5v22M202,4v24M206,7v18M210,6v20M214,8v16M218,2v28M222,6v20M226,5v22M230,3v26M234,10v12M238,5v22M242,6v20M246,6v20M250,7v18M254,9v14M258,6v20M262,8v16M266,7v18M270,8v16M274,10v12M278,8v16M282,10v12M286,8v16M290,10v12M294,10v12M298,9v14M302,13v6M306,11v10M310,11v10M314,11v10M318,10v12M322,11v10M326,7v18M330,10v12M334,7v18M338,5v22M342,11v10M346,7v18M350,9v14M354,4v24M358,7v18M362,8v16M366,4v24M370,12v8M374,6v20M378,5v22M382,7v18M386,7v18M390,9v14M394,5v22M398,8v16M402,7v18M406,3v26M410,8v16M414,5v22M418,8v16M422,4v24M426,9v14M430,13v6M434,13v6M438,14v4M442,11v10M446,6v20M450,6v20M454,7v18M458,6v20M462,6v20M466,8v16M470,10v12M474,10v12M478,10v12M482,7v18M486,5v22M490,6v20M494,7v18M498,10v12M502,10v12M506,10v12M510,10v12M514,4v24M518,7v18M522,6v20M526,9v14M530,7v18M534,9v14M538,10v12M542,6v20M546,11v10M550,9v14M554,8v16M558,8v16M562,7v18M566,10v12M570,7v18M574,10v12M578,10v12M582,12v8M586,13v6M590,14v4M594,10v12M598,4v24M602,6v20M606,9v14M610,6v20M614,10v12M618,5v22M622,3v26M626,5v22M630,4v24M634,6v20M638,2v28M642,6v20M646,5v22M650,1v30M654,9v14M658,5v22M662,4v24M666,3v26M670,4v24M674,2v28M678,7v18M682,10v12M686,11v10M690,12v8M694,13v6M698,14v4M702,15v2"/><use href="#peaks"/>
               </svg>
               <input type="range" min="0" max="52" step="0.1" value="0" aria-label="Posição no vídeo">
             </div>
@@ -196,7 +197,69 @@ FrameAnything. Do chat ao corte final.</template>
 <li><button type="button" data-start="44" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/results.webp"><time datetime="PT44S">0:44</time></span><span class="scene-title">Resultado</span></button></li></ol>
       </nav>
     </section>
-    <section class="formats" id="formats" aria-labelledby="cuts">
+    <section id="use-cases" aria-label="Exemplos">
+    <article class="race" id="foilrush" aria-labelledby="race-title">
+      <div class="wrap">
+        <div class="race-copy">
+          <p class="case-kind">Trailer de jogo</p>
+          <h2 id="race-title" aria-label="FOILRUSH">
+            <span class="race-mark" aria-hidden="true">
+              <svg viewBox="0 0 81 86"><path d="M0 86 42 0h12L12 86zM16 86 58 0h12L28 86z"/><path d="M32 86 74 0h7L39 86z"/></svg>
+              FOIL<span>RUSH</span>
+            </span>
+          </h2>
+          <p class="race-text">Duas ultrapassagens em 12 segundos. Importamos a corrida 3D como um único clipe no FrameAnything e exportamos a 60 fps com o Cinetic.</p>
+          <nav class="race-cuts" aria-label="Ir para uma cena de FOILRUSH" hidden>
+            <button type="button" data-cut="0" aria-controls="trailer"><time datetime="PT0S">0:00</time>Câmera de perseguição</button>
+            <button type="button" data-cut="6" aria-controls="trailer"><time datetime="PT6S">0:06</time>Vista aérea</button>
+            <button type="button" data-cut="9.5" aria-controls="trailer"><time datetime="PT9.5S">0:09.5</time>Entrada do título</button>
+          </nav>
+        </div>
+        <div class="race-player">
+          <div class="screen">
+            <video id="trailer" width="1920" height="1080" controls playsinline preload="none"
+              aria-label="FOILRUSH, trailer conceitual de uma corrida de barcos" poster="../assets/FOILRUSH.jpg" src="../assets/FOILRUSH.mp4?v=a2fac5318e2f">
+              <track kind="captions" srclang="pt-BR" label="Legendas em português">
+              <a href="../assets/FOILRUSH.mp4?v=a2fac5318e2f">Abrir o MP4</a>
+            </video>
+            <template id="race-subtitles">WEBVTT
+
+00:00:00.000 --&gt; 00:00:02.500
+[Água espirra ao som do sintetizador.]
+Quarto lugar. Volta 2 de 3.
+
+00:00:02.500 --&gt; 00:00:04.000
+[Os barcos correm lado a lado.]
+No limite.
+
+00:00:04.000 --&gt; 00:00:06.000
+[O barco vermelho acelera e ultrapassa.]
+Terceiro lugar.
+
+00:00:06.000 --&gt; 00:00:07.500
+[Vista aérea do rastro na água.]
+Potência máxima.
+
+00:00:07.500 --&gt; 00:00:09.500
+[Outra ultrapassagem no portal.]
+Segundo lugar.
+
+00:00:09.500 --&gt; 00:00:12.000
+[A música termina.]
+FOILRUSH. Rompa a superfície.</template>
+            <noscript><a href="../assets/FOILRUSH.pt-BR.vtt">Legendas em português</a></noscript>
+            <button type="button" class="roll" aria-controls="trailer" hidden>
+              <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg>Assistir ao trailer <time datetime="PT12S">0:12</time></span>
+            </button>
+            <div class="failure" role="alert" hidden>
+              <p>Não foi possível reproduzir o filme aqui.</p>
+              <div><button type="button">Tentar de novo</button><a href="../assets/FOILRUSH.mp4?v=a2fac5318e2f">Abrir o MP4</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="formats" id="formats" aria-labelledby="cuts">
       <div class="wrap">
         <div class="prints">
           <figure>
@@ -209,6 +272,7 @@ FrameAnything. Do chat ao corte final.</template>
           </figure>
         </div>
         <div class="explanation">
+          <p class="case-kind">Vídeo para redes sociais</p>
           <h2 id="cuts">Um corte em dois formatos</h2>
           <p>Compare o mesmo quadro nas duas versões da Orbit Vinyl Night. Na versão para o feed, o horário fica mais perto do disco.</p>
           <button type="button" class="replay" aria-controls="film" hidden>
@@ -217,6 +281,7 @@ FrameAnything. Do chat ao corte final.</template>
           </button>
         </div>
       </div>
+    </article>
     </section>
     <section id="notes" class="wrap info" aria-labelledby="release">
       <div>
@@ -253,6 +318,7 @@ FrameAnything. Do chat ao corte final.</template>
   <footer>
     <div class="wrap">
       <a class="brand" href="#top"><img src="../mark.svg" width="34" height="32" alt=""><b>Frame<span>Anything</span></b></a>
+      <small class="sound-credit">Orbit Vinyl Night · Música e efeitos sonoros do ElevenLabs</small>
       <div class="links">
         <a lang="en" hreflang="en" href="../index.html">English</a>
         <a href="https://github.com/Andretuta/andretuta.github.io/tree/main/FrameAnything">GitHub</a>
