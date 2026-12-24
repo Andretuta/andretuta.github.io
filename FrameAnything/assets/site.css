@@ -113,10 +113,15 @@ h1 > span { display: block }
 .cursor { display: inline-block; position: relative; vertical-align: -.06em; height: .78em; width: .041em; margin-left: .105em; background: var(--accent) }
 .cursor::before { content: ""; position: absolute; width: .16em; height: .14em; left: 50%; transform: translateX(-50%); top: -.08em; background: inherit; clip-path: polygon(0 0,100% 0,100% 55%,50% 100%,0 55%) }
 .lead p { margin: 24px 0 32px; max-width: 34ch; font-size: clamp(1rem, 1.32vw, 1.1875rem); line-height: 1.58; color: var(--secondary); font-weight: 500; letter-spacing: -.01em }
-.watch { min-width: 13.5rem; min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 24px; border-radius: 13px; font-size: .96rem; letter-spacing: -.012em; font-weight: 700; background-color: var(--accent); color: var(--accent-ink); box-shadow: inset 0 1px 0 var(--key-light), inset 0 -2px 1px var(--key-base); transition: transform var(--ease) }
-.watch svg { width: 1.3rem; height: 1.3rem; stroke-width: 2 }
-.watch:hover { background-color: var(--pressed) }
-.watch:active { transform: translateY(1px) }
+.actions { display: flex; flex-wrap: wrap; gap: 12px }
+.watch, .get { flex: 1 1 16rem; max-width: 18rem; min-width: 13.5rem; min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 24px; border-radius: 13px; font-size: .96rem; letter-spacing: -.012em; font-weight: 700; transition: transform var(--ease) }
+.watch { color: var(--paper); box-shadow: inset 0 0 0 1px var(--waveform) }
+.get { background-color: var(--accent); color: var(--accent-ink); box-shadow: inset 0 1px 0 var(--key-light), inset 0 -2px 1px var(--key-base) }
+.watch svg, .get svg { width: 1.3rem; height: 1.3rem; stroke-width: 2 }
+.watch:hover { color: var(--accent); box-shadow: inset 0 0 0 1px currentColor }
+.get:hover { background-color: var(--pressed) }
+.watch:active, .get:active { transform: translateY(1px) }
+.lead .requirements { margin: 12px 0 0; max-width: 40ch; font-size: .9375rem; line-height: 1.5; color: var(--dim) }
 .watch:not(.is-playing) .pause, .watch.is-playing .speaker { display: none }
 
 .monitor {
@@ -307,6 +312,9 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   .lead h1 { font-size: clamp(3rem, 7.8vw, 4rem); grid-column: 1/-1 }
   h1 > span { display: inline }
   .lead p { margin: 0; max-width: 40ch }
+  .actions { flex-direction: column; flex-wrap: nowrap }
+  .watch, .get { flex: none; max-width: none }
+  .lead .requirements { grid-column: 1/-1; margin: 0; max-width: none }
   .chapters { margin-top: 20px }
   .duration { display: inline }
   .race .wrap { grid-template-columns: minmax(0,1fr); gap: 24px; padding-block: 52px }
@@ -344,7 +352,8 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   .lead { display: block }
   .lead h1 { font-size: clamp(2.5rem, 11.8vw, 4rem); line-height: 1.04 }
   .lead p { margin-block: 16px 20px; font-size: .96875rem; line-height: 1.55 }
-  .watch { font-size: .90625rem; min-height: 48px; min-width: 12.25rem; padding: 12px 20px; gap: 8px }
+  .watch, .get { font-size: .90625rem; min-height: 48px; min-width: 12.25rem; padding: 12px 20px; gap: 8px }
+  .lead .requirements { margin-top: 12px }
   .monitor { border-radius: 16px; padding: 4px 4px 0 }
   .screen { border-radius: 11px }
   .deck { margin: 0 -2px; min-height: 48px }
@@ -383,7 +392,7 @@ footer .links { gap: 4px 32px; flex-wrap: wrap }
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important }
 }
 @media (forced-colors: active) {
-  .watch, .still, .monitor { border: 1px solid ButtonText }
+  .watch, .get, .still, .monitor { border: 1px solid ButtonText }
   .wave { display: none }
   .soundtrack input { appearance: auto }
   [data-start][aria-current=true] .still, #cc[aria-pressed=true] { outline: 2px solid Highlight; outline-offset: -2px }

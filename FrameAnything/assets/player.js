@@ -274,8 +274,8 @@
     });
     film.addEventListener("play", () => { if (!film.paused) trailer.pause(); });
     document.addEventListener("visibilitychange", () => { if (document.hidden) trailer.pause(); });
-    new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting && !document.fullscreenElement) trailer.pause();
+    new IntersectionObserver(entries => {
+      if (!entries.at(-1).isIntersecting && !document.fullscreenElement) trailer.pause();
     }).observe(trailer);
     trailer.controls = false;
     if (trailer.error) unavailable();
@@ -304,8 +304,9 @@
   reduce.addEventListener("change", () => {
     if (reduce.matches) { following = false; film.pause(); }
   });
-  const observer = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
+  // A busy page can deliver "left" and "came back" together, oldest first.
+  const observer = new IntersectionObserver(entries => {
+    visible = entries.at(-1).isIntersecting;
     visibility();
   });
   // Let the browser position inbound release-note anchors before starting the preview.

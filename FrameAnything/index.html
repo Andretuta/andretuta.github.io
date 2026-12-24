@@ -20,8 +20,8 @@
   <link rel="canonical" href="https://andretuta.github.io/FrameAnything/">
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="alternate" hreflang="pt-BR" href="./pt-BR/index.html">
-  <link rel="stylesheet" href="./assets/site.css?v=d4b8955e2c69">
-  <script src="./assets/player.js?v=9fba4fa1dc5b" defer></script>
+  <link rel="stylesheet" href="./assets/site.css?v=813c6880193b">
+  <script src="./assets/player.js?v=cf8e9bd9187b" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#monitor">Skip to the film</a>
@@ -42,7 +42,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5.5 5 5.5 13 0 18-5.5-5-5.5-13 0-18Z"/></svg>
           PT-BR
         </a>
-        <a class="project" href="https://github.com/Andretuta/andretuta.github.io/tree/main/FrameAnything">
+        <a class="project" href="https://github.com/Andretuta/FrameAnything">
           GitHub
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
@@ -55,12 +55,19 @@
         <div class="lead">
           <h1 id="headline">Edit video <span>in your own</span> <span>words<span class="cursor" aria-hidden="true"></span></span></h1>
           <p>Describe a scene in chat. Preview your changes and export MP4s locally.</p>
-          <button class="watch" type="button" aria-controls="film" data-play="Watch with sound" data-pause="Pause" data-resume="Resume film" hidden>
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="speaker"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="pause"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
-            <span>Watch with sound</span>
-          </button>
-          <noscript><a class="watch" href="./assets/FrameAnything.mp4?v=3284819aece1">Open the MP4</a></noscript>
+          <div class="actions">
+            <a class="get" href="https://github.com/Andretuta/FrameAnything/releases/latest">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+              <span>Download for Windows</span>
+            </a>
+            <button class="watch" type="button" aria-controls="film" data-play="Watch with sound" data-pause="Pause" data-resume="Resume film" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="speaker"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="pause"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
+              <span>Watch with sound</span>
+            </button>
+            <noscript><a class="watch" href="./assets/FrameAnything.mp4?v=3284819aece1">Open the MP4</a></noscript>
+          </div>
+          <p class="requirements">Free. Windows x64. MP4 export needs an NVIDIA GPU.</p>
         </div>
         <div class="monitor" id="monitor" tabindex="-1" role="group" aria-label="Orbit Vinyl Night, a FrameAnything product film">
           <div class="screen">
@@ -295,7 +302,7 @@ FOILRUSH. Break the surface.</template>
       <div>
         <h2 id="guide">How to update</h2>
         <p class="backup">Back up original media separately.</p>
-        <p class="availability">No packages published.</p>
+        <p class="availability">Signed updates available for Windows x64</p>
       </div>
       <div class="instructions">
         <details open>
@@ -309,7 +316,7 @@ FOILRUSH. Break the surface.</template>
         <details>
           <summary>Before restarting</summary>
           <p>Review the changes, save your work and finish any exports. The updater saves a copy of your project.</p>
-          <p>With a compatible signed update, select Review update, then Update and restart. If the studio only shows release notes, get a trusted full build.</p>
+          <p>With a compatible signed update, select Review update, then Update and restart. If the studio asks for the full installer, download it from GitHub.</p>
         </details>
       </div>
     </section>
@@ -320,7 +327,7 @@ FOILRUSH. Break the surface.</template>
       <small class="sound-credit">Orbit Vinyl Night · Music and sound effects by ElevenLabs</small>
       <div class="links">
         <a lang="pt-BR" hreflang="pt-BR" href="./pt-BR/index.html">Português (Brasil)</a>
-        <a href="https://github.com/Andretuta/andretuta.github.io/tree/main/FrameAnything">GitHub</a>
+        <a href="https://github.com/Andretuta/FrameAnything">GitHub</a>
         <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
       </div>
     </div>
