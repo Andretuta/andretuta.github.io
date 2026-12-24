@@ -3,28 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Descreva a cena no chat. Ajuste a prévia e exporte no computador.">
+  <meta name="description" content="Escreva no chat o que você quer, ajuste as cenas e exporte em MP4. 538 estilos prontos, grátis e de código aberto, no seu computador.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FrameAnything">
   <meta property="og:url" content="https://andretuta.github.io/FrameAnything/pt-BR/">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="FrameAnything | Edite vídeos com suas palavras">
-  <meta property="og:description" content="Descreva a cena no chat. Ajuste a prévia e exporte no computador.">
-  <meta property="og:image" content="https://andretuta.github.io/FrameAnything/assets/poster.jpg">
-  <meta property="og:image:alt" content="Um disco de vinil preto da Orbit ao lado da frase “Edit video in chat” sobre fundo laranja.">
+  <meta property="og:title" content="FrameAnything | Estúdio de vídeo com IA, grátis para Windows">
+  <meta property="og:description" content="Escreva no chat o que você quer, ajuste as cenas e exporte em MP4. 538 estilos prontos, grátis e de código aberto, no seu computador.">
+  <meta property="og:image" content="https://andretuta.github.io/FrameAnything/assets/share.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="O nome FrameAnything cercado por quadros de vários estilos de vídeo, da gravura japonesa ao neon e ao 3D.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://andretuta.github.io/FrameAnything/assets/share.jpg">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#111214">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self' blob:; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>FrameAnything | Edite vídeos com suas palavras</title>
+  <title>FrameAnything | Estúdio de vídeo com IA, grátis para Windows</title>
   <link rel="canonical" href="https://andretuta.github.io/FrameAnything/pt-BR/">
+  <link rel="alternate" hreflang="en" href="https://andretuta.github.io/FrameAnything/">
+  <link rel="alternate" hreflang="pt-BR" href="https://andretuta.github.io/FrameAnything/pt-BR/">
+  <link rel="alternate" hreflang="x-default" href="https://andretuta.github.io/FrameAnything/">
   <link rel="icon" type="image/svg+xml" href="../mark.svg">
-  <link rel="alternate" hreflang="en" href="../index.html">
-  <link rel="stylesheet" href="../assets/site.css?v=813c6880193b">
-  <script src="../assets/player.js?v=cf8e9bd9187b" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=709ff5279bf9">
+  <script src="../assets/site.js?v=a928418ba5cf" defer></script>
+  <script src="../assets/player.js?v=3004a1752e90" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#monitor">Ir para o filme</a>
+<body id="top" data-copied="Copiado">
+  <a class="skip" href="#content">Ir para o conteúdo</a>
   <header class="mast">
     <div class="wrap">
       <a class="brand" href="#top"><img src="../mark.svg" width="34" height="32" alt=""><b>Frame<span>Anything</span></b></a>
@@ -32,10 +38,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
       <nav id="sections" aria-label="Navegação principal">
-        <a href="#demo">Filme</a>
-        <a href="#use-cases">Exemplos</a>
-        <a href="#notes">Novidades <span class="nav-version">v1.1.1</span></a>
-        <a href="#update">Como atualizar</a>
+        <a href="#styles">Estilos</a>
+        <a href="#program">Programa</a>
+        <a href="#engines">Motores</a>
+        <a href="#use-cases">Filmes</a>
+        <a href="#notes">Novidades</a>
       </nav>
       <div class="links">
         <a class="locale" lang="en" hreflang="en" href="../index.html" aria-label="EN, English" title="English">
@@ -46,20 +53,230 @@
           GitHub
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
+        <a class="get" href="https://github.com/Andretuta/FrameAnything/releases/latest" aria-label="Baixar para Windows">Baixar</a>
       </div>
     </div>
   </header>
-  <main>
-    <section class="wrap hero" id="demo" aria-labelledby="headline">
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="headline">
+      <div class="lead">
+        <h1 id="headline">Escreva.<span class="cursor" aria-hidden="true"></span> <span>Veja virar vídeo.</span></h1>
+        <p class="pitch">Diga no chat o que você quer. A IA monta as cenas, você ajusta o que quiser e exporta em MP4. Roda no seu computador, grátis e de código aberto.</p>
+        <div class="actions">
+          <a class="get" href="https://github.com/Andretuta/FrameAnything/releases/latest">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+            <span>Baixar para Windows</span>
+          </a>
+          <a class="more" href="#styles">Ver os 538 estilos</a>
+        </div>
+        <p class="requirements">Windows de 64 bits. Para gravar MP4, use uma placa de vídeo NVIDIA.</p>
+      </div>
+      <div class="finder" data-reel="wall" data-time="5000">
+        <ul class="wall" aria-hidden="true">
+<li><img src="../assets/styles/lemo-art-deco.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-neon-tubes.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-vintage-collage.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-hologram-hud.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-midcentury-toon.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-double-exposure.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-iso-infographic.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-cel-anime-80s.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="1" data-key="lemo-ukiyoe" data-name="Gravura japonesa" class="on"><img src="../assets/styles/lemo-ukiyoe.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="2" data-key="frameanything-cut-by-cut" data-name="Corte por corte"><img src="../assets/styles/frameanything-cut-by-cut.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="3" data-key="lemo-lowpoly-island" data-name="Ilha em poucos polígonos"><img src="../assets/styles/lemo-lowpoly-island.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="4" data-key="explainer-blackhole-glsl" data-name="Buraco negro"><img src="../assets/styles/explainer-blackhole-glsl.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="5" data-key="lemo-silhouette-rhythm" data-name="Silhuetas no ritmo"><img src="../assets/styles/lemo-silhouette-rhythm.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-precise-mechanism.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-paper-theatre.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="15" data-key="lemo-risograph" data-name="Impressão em risografia"><img src="../assets/styles/lemo-risograph.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="13" data-key="explainer-billion-dark-cinema" data-name="Riqueza em preto e dourado"><img src="../assets/styles/explainer-billion-dark-cinema.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="11" data-key="cinetic-studio-moving-bands" data-name="Faixas em sequência"><img src="../assets/styles/cinetic-studio-moving-bands.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="9" data-key="explainer-crash-physics-3d" data-name="Física da batida"><img src="../assets/styles/explainer-crash-physics-3d.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="6" data-key="cinetic-glow-bars" data-name="Vidro canelado"><img src="../assets/styles/cinetic-glow-bars.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-woodcut.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-spy-titles.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="14" data-key="colagem" data-name="Recortes de papel"><img src="../assets/styles/colagem.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="12" data-key="lemo-hd-2d" data-name="Pixel em cenário 3D"><img src="../assets/styles/lemo-hd-2d.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="10" data-key="lemo-papercut-red" data-name="Recorte de papel vermelho"><img src="../assets/styles/lemo-papercut-red.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="8" data-key="lemo-impasto" data-name="Óleo com espátula"><img src="../assets/styles/lemo-impasto.webp" width="640" height="360" decoding="async" alt=""></li>
+<li data-stop="7" data-key="lemo-paper-lantern" data-name="Caixa de luz em papel"><img src="../assets/styles/lemo-paper-lantern.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/cinetic-light-word.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-pixel-rpg.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/explainer-heritage-architecture-walk.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/explainer-teded-editorial-cutout.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/explainer-civic-infra-exploded.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/cinetic-bento-fly.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/lemo-firefly-pointillism.webp" width="640" height="360" decoding="async" alt=""></li>
+<li><img src="../assets/styles/explainer-vox-halftone.webp" width="640" height="360" decoding="async" alt=""></li>
+        </ul>
+        <div class="sight" aria-hidden="true"></div>
+        <div class="finder-bar">
+          <a class="caption" href="estilos/index.html#lemo-ukiyoe"><span>Gravura japonesa</span><span class="cursor" aria-hidden="true"></span></a>
+          <div>
+            <button type="button" class="step" aria-label="Próximo estilo" title="Próximo estilo" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="hush" data-pause="Pausar prévias" data-play="Reproduzir prévias" hidden><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg><span></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="styles" class="styles" aria-labelledby="eras-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="eras-title">Uma cena, 33 séculos de estilo</h2>
+          <p>A mesma mulher, o mesmo gato, o mesmo chá. Só muda o estilo.</p>
+        </div>
+        <div class="choice eras" data-reel="choice" data-time="4200" role="group" aria-labelledby="eras-title">
+<label><input type="radio" name="era" checked><span class="year">1350 a.C.</span> <span>Mural egípcio</span></label>
+<figure><img src="../assets/styles/arte-egypt.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Mural egípcio."></figure>
+<label><input type="radio" name="era"><span class="year">530 a.C.</span> <span>Vaso grego</span></label>
+<figure><img src="../assets/styles/arte-greek.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Vaso grego."></figure>
+<label><input type="radio" name="era"><span class="year">1889</span> <span>Pós-impressionismo de Van Gogh</span></label>
+<figure><img src="../assets/styles/arte-postimp.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Pós-impressionismo de Van Gogh."></figure>
+<label><input type="radio" name="era"><span class="year">1896</span> <span>Art nouveau</span></label>
+<figure><img src="../assets/styles/arte-nouveau.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Art nouveau."></figure>
+<label><input type="radio" name="era"><span class="year">1923</span> <span>Cartaz Bauhaus</span></label>
+<figure><img src="../assets/styles/arte-bauhaus.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Cartaz Bauhaus."></figure>
+<label><input type="radio" name="era"><span class="year">1962</span> <span>Pop dos anos 60</span></label>
+<figure><img src="../assets/styles/arte-pop.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Pop dos anos 60."></figure>
+<label><input type="radio" name="era"><span class="year">1985</span> <span>Jogo de 8 bits</span></label>
+<figure><img src="../assets/styles/arte-8bit.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Jogo de 8 bits."></figure>
+<label><input type="radio" name="era"><span class="year">2011</span> <span>Vaporwave</span></label>
+<figure><img src="../assets/styles/arte-vaporwave.webp" width="640" height="360" loading="lazy" decoding="async" alt="Uma mulher toma chá ao lado de um gato. Estilo: Vaporwave."></figure>
+        </div>
+      </div>
+      <div class="wrap wide">
+        <div class="heading">
+          <h2 id="mosaic-title">538 estilos para começar</h2>
+          <p>Escolha um, copie o pedido e cole no chat.</p>
+          <button type="button" class="hush" data-pause="Pausar prévias" data-play="Reproduzir prévias" hidden><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg><span></span></button>
+        </div>
+        <div class="mosaic" data-reel="mosaic" data-time="4200">
+          <ul role="list">
+<li class="w"><a href="estilos/index.html#lemo-glass-product"><img src="../assets/styles/lemo-glass-product.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Produto em vidro</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-manga-panels"><img src="../assets/styles/lemo-manga-panels.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Página de mangá</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-scratch-film"><img src="../assets/styles/lemo-scratch-film.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Filme riscado</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-brick-toy"><img src="../assets/styles/lemo-brick-toy.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Blocos de montar</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-thermal-camera"><img src="../assets/styles/lemo-thermal-camera.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Câmera térmica</span></a></li>
+<li class="t"><a href="estilos/index.html#cartaz"><img src="../assets/styles/cartaz.webp" width="360" height="640" loading="lazy" decoding="async" alt=""><span>Cartaz de evento</span></a></li>
+<li class="t"><a href="estilos/index.html#curiosidade"><img src="../assets/styles/curiosidade.webp" width="360" height="640" loading="lazy" decoding="async" alt=""><span>Mundo em miniatura</span></a></li>
+<li class="t"><a href="estilos/index.html#tinta"><img src="../assets/styles/tinta.webp" width="360" height="640" loading="lazy" decoding="async" alt=""><span>História em tinta</span></a></li>
+<li class="w"><a href="estilos/index.html#cinetic-studio-advancing-matte"><img src="../assets/styles/cinetic-studio-advancing-matte.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Máscara progressiva</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-crayon-world"><img src="../assets/styles/lemo-crayon-world.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Mundo 3D em giz de cera</span></a></li>
+<li class="s"><a href="estilos/index.html#explainer-fern-3d-crime-room"><img src="../assets/styles/explainer-fern-3d-crime-room.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Cena de crime em maquete</span></a></li>
+<li class="s"><a href="estilos/index.html#explainer-domino-chain-3d"><img src="../assets/styles/explainer-domino-chain-3d.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Dominó gigante</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-pen-plotter"><img src="../assets/styles/lemo-pen-plotter.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Máquina que desenha</span></a></li>
+<li class="s"><a href="estilos/index.html#explainer-liquid-glass-manifesto"><img src="../assets/styles/explainer-liquid-glass-manifesto.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Manifesto em vidro líquido</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-rubber-hose"><img src="../assets/styles/lemo-rubber-hose.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Desenho dos anos 30</span></a></li>
+<li class="w"><a href="estilos/index.html#lemo-tilt-shift"><img src="../assets/styles/lemo-tilt-shift.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Cidade em miniatura</span></a></li>
+<li class="s"><a href="estilos/index.html#explainer-motorsport-crash-replay"><img src="../assets/styles/explainer-motorsport-crash-replay.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Replay de corrida</span></a></li>
+<li class="s"><a href="estilos/index.html#lemo-shadow-puppet"><img src="../assets/styles/lemo-shadow-puppet.webp" width="640" height="360" loading="lazy" decoding="async" alt=""><span>Teatro de sombras chinês</span></a></li>
+          </ul>
+        </div>
+        <a class="more" href="estilos/index.html">Abrir a galeria completa</a>
+        <h3 class="unseen" id="areas-title">Estilos por categoria</h3>
+        <ul class="index" role="list" aria-labelledby="areas-title">
+<li><a href="estilos/index.html#art-and-painting">Arte e pintura <sup>65</sup></a></li>
+<li><a href="estilos/index.html#cartoons-and-games">Desenhos e jogos <sup>16</sup></a></li>
+<li><a href="estilos/index.html#light-and-film">Luz e filme <sup>10</sup></a></li>
+<li><a href="estilos/index.html#motion-looks">Visuais de motion <sup>18</sup></a></li>
+<li><a href="estilos/index.html#video-recipes">Receitas de vídeo <sup>21</sup></a></li>
+<li><a href="estilos/index.html#posters-and-lettering">Cartaz e letras <sup>22</sup></a></li>
+<li><a href="estilos/index.html#documentary">Documentário <sup>29</sup></a></li>
+<li><a href="estilos/index.html#maps-and-data">Mapas e dados <sup>39</sup></a></li>
+<li><a href="estilos/index.html#science-and-3d">Ciência e 3D <sup>42</sup></a></li>
+<li><a href="estilos/index.html#products-and-screens">Produto e telas <sup>18</sup></a></li>
+<li><a href="estilos/index.html#short-videos">Vídeos curtos <sup>13</sup></a></li>
+<li><a href="estilos/index.html#stories-and-ideas">Histórias e ideias <sup>11</sup></a></li>
+<li><a href="estilos/index.html#technology">Tecnologia <sup>19</sup></a></li>
+<li><a href="estilos/index.html#line-and-board">Traço e quadro <sup>15</sup></a></li>
+<li><a href="estilos/index.html#living-backgrounds">Fundos vivos <sup>12</sup></a></li>
+<li><a href="estilos/index.html#complete-looks">Visuais completos <sup>14</sup></a></li>
+<li><a href="estilos/index.html#type-motion">Movimentos de letra <sup>43</sup></a></li>
+<li><a href="estilos/index.html#camera-moves">Movimentos de câmera <sup>11</sup></a></li>
+<li><a href="estilos/index.html#scene-transitions">Passagens de cena <sup>29</sup></a></li>
+<li><a href="estilos/index.html#object-motion">Movimentos de objeto <sup>26</sup></a></li>
+<li><a href="estilos/index.html#interface-motion">Movimentos de tela <sup>35</sup></a></li>
+<li><a href="estilos/index.html#effects">Efeitos <sup>23</sup></a></li>
+<li><a href="estilos/index.html#app-screens">Telas de programas <sup>7</sup></a></li>
+        </ul>
+        <p class="fine">As prévias são dos seus autores. <a href="estilos/index.html#credits">Créditos e licenças</a></p>
+      </div>
+    </section>
+
+    <section id="program" class="program" aria-labelledby="program-title">
+      <div class="wrap wide">
+        <div class="heading">
+          <h2 id="program-title">Tudo em uma janela</h2>
+          <p>Telas reais. A casa de sucos, as contas e as respostas da IA são exemplos.</p>
+        </div>
+        <div class="choice window" role="group" aria-label="Abas do programa">
+<label><input type="radio" name="tab" checked><span>Conversa</span></label>
+<figure><figcaption>Peça a mudança com suas palavras. Compare o antes e o depois e fique com o que preferir.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-chat-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-chat.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Conversa."></picture></figure>
+<label><input type="radio" name="tab"><span>Campanhas</span></label>
+<figure><figcaption>Todos os cortes de um projeto lado a lado, para comparar, copiar ou gravar.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-campaigns-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-campaigns.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Campanhas."></picture></figure>
+<label><input type="radio" name="tab"><span>Editor</span></label>
+<figure><figcaption>Ajuste legenda, tempo, efeito e ordem à mão, cena por cena.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-editor-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-editor.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Editor."></picture></figure>
+<label><input type="radio" name="tab"><span>Estilos</span></label>
+<figure><figcaption>Veja a prévia de cada estilo e leve um deles para o seu vídeo.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-styles-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-styles.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Estilos."></picture></figure>
+<label><input type="radio" name="tab"><span>Vozes</span></label>
+<figure><figcaption>Ouça uma amostra e escolha a voz de cada corte.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-voices-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-voices.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Vozes."></picture></figure>
+<label><input type="radio" name="tab"><span>Oráculo</span></label>
+<figure><figcaption>Guarde os vídeos que inspiram você e tire deles novos ângulos.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-references-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-references.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Oráculo."></picture></figure>
+<label><input type="radio" name="tab"><span>Gravações</span></label>
+<figure><figcaption>Escolha os formatos uma vez. A fila faz um MP4 de cada.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-exports-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-exports.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Gravações."></picture></figure>
+<label><input type="radio" name="tab"><span>Aprendeu &amp; Regras</span></label>
+<figure><figcaption>Escreva uma preferência uma vez e a IA a recebe em toda mensagem.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-rules-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-rules.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Aprendeu &amp; Regras."></picture></figure>
+<label><input type="radio" name="tab"><span>Configurações</span></label>
+<figure><figcaption>Conecte sua IA, escolha os motores e verifique atualizações.</figcaption><picture><source media="(max-width: 39rem)" srcset="../assets/screens/pt-BR-settings-phone.webp" width="780" height="1040"><img src="../assets/screens/pt-BR-settings.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Tela do FrameAnything: Configurações."></picture></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="requests" class="requests" aria-labelledby="requests-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="requests-title">Copie, cole, troque uma palavra</h2>
+          <p>Pedidos que já funcionam no chat e o que sai de cada um.</p>
+        </div>
+<section><h3>Começar</h3><ul role="list"><li><p class="ask">Desenhe um vídeo vertical de 12 segundos para uma cafeteria que abre às 7. Comece com uma xícara e termine com o horário, em laranja sobre azul-escuro.</p><p class="gives"><b>Resultado:</b> um rascunho desenhado em 2D, com cenas e legendas prontas para ajustar.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li>
+<li><p class="ask">Escreva três versões deste vídeo, cada uma com uma abertura diferente. Mostre as aberturas lado a lado.</p><p class="gives"><b>Resultado:</b> três cortes novos, com os primeiros quadros juntos para você escolher.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li>
+<li><p class="ask">Aplique a receita “Cartaz de evento” neste vídeo e deixe com 10 segundos.</p><p class="gives"><b>Resultado:</b> a mesma mensagem em outra montagem e a lista dos arquivos que faltam.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li></ul></section>
+<section><h3>Ajustar</h3><ul role="list"><li><p class="ask">Deixe a cena 2 com 3 segundos, com uma aproximação lenta, e escreva uma legenda curta para ela.</p><p class="gives"><b>Resultado:</b> só a cena 2 muda. Você compara o antes e o depois.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li>
+<li><p class="ask">Encaixe o vídeo inteiro em 15 segundos, no formato 4:5.</p><p class="gives"><b>Resultado:</b> nova duração e novo formato, com as cenas na mesma ordem.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li>
+<li><p class="ask">Confira o ritmo. Dá tempo de ler todas as legendas?</p><p class="gives"><b>Resultado:</b> a cena e o segundo de cada legenda que passa rápido demais.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li></ul></section>
+<section><h3>Finalizar</h3><ul role="list"><li><p class="ask">Prepare uma narração com voz calma para este roteiro.</p><p class="gives"><b>Resultado:</b> o texto espera sua revisão em Vozes. A ElevenLabs narra com a sua conta.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li>
+<li><p class="ask">Está pronto. Prepare o MP4 vertical.</p><p class="gives"><b>Resultado:</b> a janela de gravação abre. Você confere e clica em Gravar MP4.</p><button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg><span>Copiar</span></button></li></ul></section>
+      </div>
+    </section>
+
+    <section id="engines" class="engines" aria-labelledby="engines-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="engines-title">Três motores, um vídeo</h2>
+          <button type="button" class="hush" data-pause="Pausar prévias" data-play="Reproduzir prévias" hidden><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg><span></span></button>
+        </div>
+        <div class="choice stage" data-reel="choice" role="group" aria-label="Motores">
+<label><input type="radio" name="engine" checked><b>HyperFrames desenha</b> <span>Títulos, formas e ilustrações em movimento.</span> <small>Opcional. Download de 35 MB em Configurações. Da HeyGen.</small></label>
+<figure><img src="../assets/engines/hyperframes.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></figure>
+<label><input type="radio" name="engine"><b>RAEA filma em 3D</b> <span>Objetos, luz e câmera, sem precisar filmar nada.</span> <small>Opcional. Download de 372 MB em Configurações. De Shane Murphy.</small></label>
+<figure><img src="../assets/engines/raea.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></figure>
+<label><input type="radio" name="engine"><b>Cinetic corta e exporta</b> <span>Junta cenas, legendas e som no MP4 final.</span> <small>Já vem no programa. Esta cena é de FOILRUSH.</small></label>
+<figure><img src="../assets/engines/cinetic.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></figure>
+        </div>
+        <p class="fine">Todo vídeo começa no Cinetic. Na hora de gravar, você pode trocar o motor das cenas desenhadas. A IA escolher o motor e criar cenas próprias em 2D e 3D ainda está em teste, na versão de código-fonte.</p>
+      </div>
+    </section>
+
+    <section class="wrap film" id="demo" aria-labelledby="film-title">
       <div class="split">
         <div class="lead">
-          <h1 id="headline">Edite vídeos <span>com suas</span> <span>palavras<span class="cursor" aria-hidden="true"></span></span></h1>
-          <p>Descreva a cena no chat. Ajuste a prévia e exporte no computador.</p>
+          <p class="case-kind">Filme de apresentação</p>
+          <h2 id="film-title">Orbit Vinyl Night</h2>
+          <p>52 segundos, de um pedido de uma linha a dois arquivos prontos.</p>
           <div class="actions">
-            <a class="get" href="https://github.com/Andretuta/FrameAnything/releases/latest">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
-              <span>Baixar para Windows</span>
-            </a>
             <button class="watch" type="button" aria-controls="film" data-play="Assistir com som" data-pause="Pausar" data-resume="Retomar filme" hidden>
               <svg aria-hidden="true" viewBox="0 0 24 24" class="speaker"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
               <svg aria-hidden="true" viewBox="0 0 24 24" class="pause"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
@@ -67,12 +284,11 @@
             </button>
             <noscript><a class="watch" href="../assets/FrameAnything.mp4?v=3284819aece1">Abrir o MP4</a></noscript>
           </div>
-          <p class="requirements">Grátis. Windows de 64 bits. Para gravar MP4, use uma placa NVIDIA.</p>
         </div>
         <div class="monitor" id="monitor" tabindex="-1" role="group" aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything">
           <div class="screen">
             <video id="film" width="1920" height="1080" controls muted playsinline preload="none"
-              aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything" poster="../assets/poster.jpg" src="../assets/FrameAnything.mp4?v=3284819aece1">
+              aria-label="Orbit Vinyl Night, filme de apresentação do FrameAnything" poster="../assets/orbit.webp" src="../assets/FrameAnything.mp4?v=3284819aece1">
               <track kind="captions" srclang="pt-BR" label="Legendas em português">
               <a href="../assets/FrameAnything.mp4?v=3284819aece1">Abrir o MP4</a>
             </video>
@@ -184,7 +400,7 @@ FrameAnything. Do chat ao corte final.</template>
       </div>
       <nav class="chapters" aria-labelledby="chapters-title" hidden>
         <div class="rail-top">
-          <h2 id="chapters-title">Ir para uma cena</h2>
+          <h3 id="chapters-title">Ir para uma cena</h3>
           <div class="rail-nav">
             <button type="button" aria-label="Cenas anteriores" id="prev">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
@@ -194,17 +410,20 @@ FrameAnything. Do chat ao corte final.</template>
             </button>
           </div>
         </div>
-        <ol role="list"><li><button type="button" data-start="0" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/brief.webp"><time datetime="PT0S">0:00</time></span><span class="scene-title">Pedido</span></button></li>
-<li><button type="button" data-start="12" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/styles.webp"><time datetime="PT12S">0:12</time></span><span class="scene-title">Estilos</span></button></li>
-<li><button type="button" data-start="18" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/chat.webp"><time datetime="PT18S">0:18</time></span><span class="scene-title">Edição no chat</span></button></li>
-<li><button type="button" data-start="25" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/motion.webp"><time datetime="PT25S">0:25</time></span><span class="scene-title">Movimento</span></button></li>
-<li><button type="button" data-start="30" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/sound.webp"><time datetime="PT30S">0:30</time></span><span class="scene-title">Áudio</span></button></li>
-<li><button type="button" data-start="34" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/compare.webp"><time datetime="PT34S">0:34</time></span><span class="scene-title">Comparação</span></button></li>
-<li><button type="button" data-start="39" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/export.webp"><time datetime="PT39S">0:39</time></span><span class="scene-title">Exportação</span></button></li>
-<li><button type="button" data-start="44" aria-controls="film"><span class="still"><img width="416" height="234" alt="" src="../assets/results.webp"><time datetime="PT44S">0:44</time></span><span class="scene-title">Resultado</span></button></li></ol>
+        <ol role="list">
+<li><button type="button" data-start="0" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/brief.webp"><time datetime="PT0S">0:00</time></span><span class="scene-title">Pedido</span></button></li>
+<li><button type="button" data-start="12" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/styles.webp"><time datetime="PT12S">0:12</time></span><span class="scene-title">Estilos</span></button></li>
+<li><button type="button" data-start="18" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/chat.webp"><time datetime="PT18S">0:18</time></span><span class="scene-title">Edição no chat</span></button></li>
+<li><button type="button" data-start="25" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/motion.webp"><time datetime="PT25S">0:25</time></span><span class="scene-title">Movimento</span></button></li>
+<li><button type="button" data-start="30" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/sound.webp"><time datetime="PT30S">0:30</time></span><span class="scene-title">Áudio</span></button></li>
+<li><button type="button" data-start="34" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/compare.webp"><time datetime="PT34S">0:34</time></span><span class="scene-title">Comparação</span></button></li>
+<li><button type="button" data-start="39" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/export.webp"><time datetime="PT39S">0:39</time></span><span class="scene-title">Exportação</span></button></li>
+<li><button type="button" data-start="44" aria-controls="film"><span class="still"><img width="416" height="234" alt="" loading="lazy" src="../assets/results.webp"><time datetime="PT44S">0:44</time></span><span class="scene-title">Resultado</span></button></li>
+        </ol>
       </nav>
     </section>
-    <section id="use-cases" aria-label="Exemplos">
+
+    <section id="use-cases" aria-label="Feitos no FrameAnything">
     <article class="race" id="foilrush" aria-labelledby="race-title">
       <div class="wrap">
         <div class="race-copy">
@@ -225,7 +444,7 @@ FrameAnything. Do chat ao corte final.</template>
         <div class="race-player">
           <div class="screen">
             <video id="trailer" width="1920" height="1080" controls playsinline preload="none"
-              aria-label="FOILRUSH, trailer conceitual de uma corrida de barcos" poster="../assets/FOILRUSH.jpg" src="../assets/FOILRUSH.mp4?v=a2fac5318e2f">
+              aria-label="FOILRUSH, trailer conceitual de uma corrida de barcos" poster="../assets/foilrush.webp" src="../assets/FOILRUSH.mp4?v=a2fac5318e2f">
               <track kind="captions" srclang="pt-BR" label="Legendas em português">
               <a href="../assets/FOILRUSH.mp4?v=a2fac5318e2f">Abrir o MP4</a>
             </video>
@@ -266,12 +485,130 @@ FOILRUSH. Rompa a superfície.</template>
         </div>
       </div>
     </article>
+    <article class="iris" id="iris" aria-labelledby="iris-title">
+      <div class="wrap">
+        <div class="heading">
+          <p class="case-kind">Lançamento de uma câmera</p>
+          <h2 id="iris-title" lang="en">Cut on red</h2>
+          <p>A IRIS 01 é uma câmera que não existe. A IA montou seis planos que deixamos preparados. Depois pedimos outra frase final, e só a frase final mudou.</p>
+        </div>
+        <div class="pair">
+          <figure>
+            <div class="screen">
+              <video width="960" height="540" controls playsinline preload="none" aria-label="Cut on red, filme horizontal sobre a câmera IRIS 01"
+                poster="../assets/iris.webp" src="../assets/FrameAnything-IRIS.mp4?v=63280262b6bf">
+                <track kind="captions" srclang="pt-BR" label="Legendas em português">
+                <a href="../assets/FrameAnything-IRIS.mp4?v=63280262b6bf">Abrir o MP4</a>
+              </video>
+            </div>
+            <figcaption>Horizontal <span>16:9</span></figcaption>
+          </figure>
+          <figure>
+            <div class="screen">
+              <video width="720" height="1280" controls playsinline preload="none" aria-label="Cut on red, filme vertical sobre a câmera IRIS 01"
+                poster="../assets/iris-9x16.webp" src="../assets/FrameAnything-IRIS-9x16.mp4?v=de3a65cdb166">
+                <track kind="captions" srclang="pt-BR" label="Legendas em português">
+                <a href="../assets/FrameAnything-IRIS-9x16.mp4?v=de3a65cdb166">Abrir o MP4</a>
+              </video>
+            </div>
+            <figcaption>Vertical <span>9:16</span></figcaption>
+          </figure>
+        </div>
+        <template id="iris-subtitles">WEBVTT
+
+00:00:00.000 --&gt; 00:00:01.670
+Seis clipes.
+
+00:00:01.670 --&gt; 00:00:03.380
+[Os clipes se encaixam]
+Cortar à mão?
+
+00:00:03.380 --&gt; 00:00:04.900
+[Uma tecla bate]
+Ou é só pedir.
+
+00:00:04.900 --&gt; 00:00:06.830
+Escolha sua IA.
+GPT-6.3 Astra
+
+00:00:06.830 --&gt; 00:00:08.500
+[Digitação]
+Monte meus clipes da IRIS em 8 s.
+
+00:00:08.500 --&gt; 00:00:09.890
+Faça o corte coincidir com o disparo.
+
+00:00:09.890 --&gt; 00:00:11.900
+Termine com “Cinema de bolso”.
+
+00:00:11.900 --&gt; 00:00:12.580
+[Tecla Enter]
+
+00:00:12.580 --&gt; 00:00:14.420
+Astra escolhe uma skill.
+edit-by-handoff
+
+00:00:14.420 --&gt; 00:00:16.500
+Alinhe os círculos.
+
+00:00:16.500 --&gt; 00:00:17.700
+[A música cede espaço ao giro da lente]
+
+00:00:17.700 --&gt; 00:00:18.900
+[O diafragma se fecha]
+
+00:00:18.900 --&gt; 00:00:19.700
+[Clique do disparador]
+
+00:00:19.700 --&gt; 00:00:21.500
+[As peças da lente se separam]
+
+00:00:21.500 --&gt; 00:00:22.700
+[O filme avança]
+
+00:00:22.700 --&gt; 00:00:24.500
+IRIS 01
+Cinema de bolso.
+
+00:00:24.500 --&gt; 00:00:25.640
+Edite no chat.
+
+00:00:25.640 --&gt; 00:00:28.870
+[Digitação]
+Siga a luz.
+
+00:00:28.870 --&gt; 00:00:32.830
+[Antes e depois]
+Cinema de bolso. → Siga a luz.
+
+00:00:32.830 --&gt; 00:00:34.650
+Exporte no computador com o Cinetic.
+
+00:00:34.650 --&gt; 00:00:36.100
+[Três cliques]
+9:16, 4:5, 16:9
+
+00:00:36.100 --&gt; 00:00:38.650
+[O contador para]
+8 segundos a 30 fps. 240 quadros.
+
+00:00:38.650 --&gt; 00:00:41.850
+Três formatos.
+Siga a luz.
+
+00:00:41.850 --&gt; 00:00:45.000
+FrameAnything
+Seus clipes. Sua IA. Sua edição.</template>
+        <noscript><a href="../assets/FrameAnything-IRIS.pt-BR.vtt">Legendas em português</a></noscript>
+        <p class="fine">Feito na versão de código-fonte, com ferramentas do chat que ainda vêm desligadas no instalador. As telas do filme foram encenadas para facilitar a leitura.</p>
+      </div>
+    </article>
     <article class="formats" id="formats" aria-labelledby="cuts">
       <div class="wrap">
         <div class="prints">
           <figure>
             <img src="../assets/orbit-9x16.webp" width="648" height="1152" loading="lazy" alt="Cartaz da Orbit Vinyl Night com o horário de sexta, às 20h, abaixo do disco.">
-            <figcaption>Retrato <span>9:16</span></figcaption>
+            <figcaption>Vertical <span>9:16</span></figcaption>
           </figure>
           <figure>
             <img src="../assets/orbit-4x5.webp" width="648" height="810" loading="lazy" alt="Cartaz da Orbit Vinyl Night adaptado ao feed com o horário de sexta, às 20h, sobre o disco.">
@@ -290,6 +627,46 @@ FOILRUSH. Rompa a superfície.</template>
       </div>
     </article>
     </section>
+
+    <section id="needs" class="wrap needs">
+      <div>
+        <h2>Use a IA que você já tem</h2>
+        <ul class="ais" role="list">
+<li>Codex (ChatGPT)</li>
+<li>Claude</li>
+<li>Gemini</li>
+        </ul>
+        <p>Editam seu vídeo pelo chat</p>
+        <ul class="ais less" role="list">
+<li>Grok Build</li>
+<li>OpenCode</li>
+<li>Muse Code</li>
+<li>Pi</li>
+<li>Kiro</li>
+        </ul>
+        <p>Escrevem e respondem no chat</p>
+        <p class="fine">Vozes da ElevenLabs e clipes do Higgsfield são opcionais. Os dois usam a sua conta. Sem conta de IA? O editor funciona à mão.</p>
+      </div>
+      <div>
+        <h2>O que o computador precisa ter</h2>
+        <ul class="must" role="list">
+<li>Windows de 64 bits</li>
+<li>Placa de vídeo NVIDIA para gravar MP4</li>
+<li>Chrome ou Edge instalado</li>
+<li>Cerca de 590 MB para baixar</li>
+        </ul>
+        <a class="get" href="https://github.com/Andretuta/FrameAnything/releases/latest">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+          <span>Baixar para Windows</span>
+        </a>
+        <p class="fine">Sem cadastro e sem senha de administrador. O instalador ainda não tem a assinatura de um editor, então o Windows pode pedir uma confirmação.</p>
+      </div>
+    </section>
+    <section id="support" class="wrap info" aria-labelledby="support-title">
+<h2 id="support-title">Apoie o projeto</h2>
+<div><p>O FrameAnything é um projeto brasileiro e independente. Se ele ajuda o seu trabalho, apoie a continuidade no APOIA.se.</p>
+<a class="back-it" href="https://apoia.se/frameanything">Apoiar no APOIA.se</a></div>
+</section>
     <section id="notes" class="wrap info" aria-labelledby="release">
       <div>
         <h2 id="release">Novidades</h2>
@@ -321,17 +698,21 @@ FOILRUSH. Rompa a superfície.</template>
         </details>
       </div>
     </section>
+
   </main>
   <footer>
     <div class="wrap">
       <a class="brand" href="#top"><img src="../mark.svg" width="34" height="32" alt=""><b>Frame<span>Anything</span></b></a>
-      <small class="sound-credit">Orbit Vinyl Night · Música e efeitos sonoros do ElevenLabs</small>
       <div class="links">
         <a lang="en" hreflang="en" href="../index.html">English</a>
         <a href="https://github.com/Andretuta/FrameAnything">GitHub</a>
+        <a href="#update">Como atualizar</a>
+        <a href="https://apoia.se/frameanything">Apoiar no APOIA.se</a>
         <a href="#top">Voltar ao início <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
       </div>
+      <small class="sound-credit">Orbit Vinyl Night · Música e efeitos sonoros da ElevenLabs</small>
     </div>
   </footer>
+  <p id="said" class="unseen" role="status"></p>
 </body>
 </html>

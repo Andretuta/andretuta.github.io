@@ -7,29 +7,7 @@
   const chapters = $(".chapters"), strip = $(".chapters ol");
   const shots = [...strip.querySelectorAll("button[data-start]")];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-  const menu = $("#menu"), sections = $("#sections"), replay = $(".replay");
-  menu.hidden = false;
-  const closeMenu = () => menu.setAttribute("aria-expanded", "false");
-  menu.addEventListener("click", () => {
-    menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
-  });
-  document.addEventListener("click", event => { if (!menu.contains(event.target)) closeMenu(); });
-  document.addEventListener("focusin", event => {
-    if (event.target !== menu && !sections.contains(event.target)) closeMenu();
-  });
-  document.addEventListener("keydown", event => {
-    if (event.key !== "Escape" || menu.getAttribute("aria-expanded") !== "true") return;
-    closeMenu();
-    menu.focus();
-  });
-  matchMedia("(max-width: 54rem)").addEventListener("change", closeMenu);
-  // A visitor arriving from Settings should stay on the same section after switching languages.
-  function translateLinks() {
-    const section = ["#use-cases", "#foilrush", "#formats", "#notes", "#update"].includes(location.hash) ? location.hash : "";
-    for (const link of document.querySelectorAll("a[hreflang]")) link.hash = section;
-  }
-  window.addEventListener("hashchange", translateLinks);
-  translateLinks();
+  const replay = $(".replay");
   const saver = navigator.connection?.saveData;
   const pad = n => "0:" + String(Math.floor(n)).padStart(2, "0");
   const label = (button, text) => {
@@ -44,6 +22,22 @@
     track.src = URL.createObjectURL(new Blob([body], { type: "text/vtt" }));
     return track;
   }
+  // One film at a time, and none outside the screen. A deliberate play ends the silent preview below.
+  const others = [...document.querySelectorAll("#use-cases video")];
+  for (const item of others) {
+    item.addEventListener("play", () => {
+      if (item.paused) return;
+      following = false;
+      for (const other of [film, ...others]) if (other !== item) other.pause();
+    });
+    new IntersectionObserver(entries => {
+      if (!entries.at(-1).isIntersecting && !document.fullscreenElement) item.pause();
+    }).observe(item);
+  }
+  document.addEventListener("visibilitychange", () => { if (document.hidden) others.forEach(item => item.pause()); });
+  film.addEventListener("play", () => { if (!film.paused) others.forEach(item => item.pause()); });
+  for (const item of document.querySelectorAll(".iris video")) attachCaptions(item, $("#iris-subtitles"));
+
   const track = attachCaptions(film, $("#subtitles"));
   function captions() {
     cc.setAttribute("aria-pressed", String(track.track.mode === "showing"));
@@ -267,16 +261,9 @@
     trailer.addEventListener("ended", highlight);
     trailer.addEventListener("play", () => {
       if (trailer.paused) return;
-      following = false;
-      film.pause();
       roll.hidden = true;
       trailer.controls = true;
     });
-    film.addEventListener("play", () => { if (!film.paused) trailer.pause(); });
-    document.addEventListener("visibilitychange", () => { if (document.hidden) trailer.pause(); });
-    new IntersectionObserver(entries => {
-      if (!entries.at(-1).isIntersecting && !document.fullscreenElement) trailer.pause();
-    }).observe(trailer);
     trailer.controls = false;
     if (trailer.error) unavailable();
     else roll.hidden = links.hidden = false;
@@ -295,7 +282,7 @@
   function visibility() {
     if (document.hidden || !visible) {
       if (!film.paused) { following = true; film.pause(); }
-    } else if (following) {
+    } else if (following && !previews.paused) {
       following = false;
       play();
     }
@@ -304,11 +291,14 @@
   reduce.addEventListener("change", () => {
     if (reduce.matches) { following = false; film.pause(); }
   });
+  // Start with half the player in view and stop when all of it has left. In between, change nothing.
   // A busy page can deliver "left" and "came back" together, oldest first.
   const observer = new IntersectionObserver(entries => {
-    visible = entries.at(-1).isIntersecting;
+    const ratio = entries.at(-1).intersectionRatio;
+    if (ratio && ratio < .5) return;
+    visible = ratio > 0;
     visibility();
-  });
+  }, { threshold: [0, .5] });
   // Let the browser position inbound release-note anchors before starting the preview.
   if (location.hash && document.readyState !== "complete") {
     window.addEventListener("load", () => requestAnimationFrame(() => observer.observe(player)), { once: true });
